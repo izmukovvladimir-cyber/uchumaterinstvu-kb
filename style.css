@@ -116,3 +116,5 @@ article .dont ol li:before{content:"✕";background:#F8E6E1;color:#B4574A;font-w
  article h1{font-size:34px}article h2{font-size:25px}.section-title{font-size:28px}
  body{font-size:17px}
 }
+
+.memo a{color:var(--pill);text-decoration:underline;font-weight:600}
